@@ -1,5 +1,5 @@
-# Large pickle files
-*.pkl
+# Large pickle file (800MB)
+similarity.pkl
 
 # Virtual environment
 .venv/
